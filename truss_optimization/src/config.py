@@ -1,0 +1,13 @@
+import numpy as np
+
+E = 70e9
+RHO = 2700
+YIELD_STRESS = 35e6
+
+FORCE_NODE = 18
+FORCE_VALUE = -30e3
+
+FIXED_DOF = [0, 1, 2*114, 2*114+1]
+
+DISP_LIMIT = 6e-3
+BUCKLING_FACTOR = 0.5
